@@ -49,7 +49,7 @@ DB_HOST=127.0.0.1
 DB_PORT=5432
 DB_DATABASE=attendance_db
 DB_USERNAME=postgres
-DB_PASSWORD=your_password
+DB_PASSWORD=My_password XD
 ```
 
 **4. Generate app key**
@@ -198,12 +198,12 @@ GET /api/api-keys
 
 | Member | Role |
 |--------|------|
-| Member 1 | Database Designer |
-| Member 2 | Model Developer (PHP OOP) |
-| Member 3 | CRUD API Developer |
-| Member 4 | Relationship API Developer |
-| Member 5 | Data Analytics API Developer |
-| Member 6 | Documentation and Testing |
+| Jayr Altoveros | Database Designer |
+| Joseph Benedict Pasciolco | Model Developer (PHP OOP) |
+| Joseph Benedict Pasciolco | CRUD API Developer |
+| Mark Joseph Merano | Relationship API Developer |
+| Van Lauigan | Data Analytics API Developer |
+| Michael Orjaleza | Documentation and Testing |
 
 ---
 
